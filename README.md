@@ -608,6 +608,7 @@ Illustrative coordination patterns expose different identity, authority, state-c
 - <u>Repo2Run</u>†: **"Repo2Run: Automated Building Executable Environment for Code Repository at Scale"**. *Hu et al.* arXiv 2025. [[Paper](https://arxiv.org/abs/2502.13681)]
 - <u>Policy-First</u>†: **"Guardrails as Infrastructure: Policy-First Control for Tool-Orchestrated Workflows"**. *Sigdel & Baral.* arXiv 2026. [[Paper](https://arxiv.org/abs/2603.18059)]
 - <u>Strong-Weak Collaboration</u>: **"An Empirical Study on Strong-Weak Model Collaboration for Repo-level Code Generation"**. *Gandhi et al.* EMNLP 2025. [[Paper](https://aclanthology.org/2025.emnlp-main.1043/)] [[Code](https://github.com/shubhamrgandhi/codegen-strong-weak-collab)]
+- <u>LAM (Harnessing LLMs as Agents)</u>†: **"Harnessing LLMs as Agents: What Does It Cost?"**. *Zhao et al.* arXiv 2026. [[Paper](https://arxiv.org/abs/2610.02488)]
 
 ---
 
