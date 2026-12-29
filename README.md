@@ -392,6 +392,7 @@ Environment drift, task ambiguity and harness coupling can complicate attributio
 - **[AutoHarness](https://arxiv.org/abs/2603.03329)** — Synthesizes code harnesses to improve an agent around a fixed model.
 - **[VeRO](https://arxiv.org/abs/2602.22480)** — Provides an evaluation harness in which agents evaluate and optimize other agents.
 - **[AgentSWE](https://arxiv.org/abs/2610.13361)** — Evaluates agents across the lifecycle of creating, editing, and improving agent codebases, making the harness itself the object of software work.
+- **[HarnessDev](https://arxiv.org/abs/2609.01437)** — Evaluates whether LLMs can build runnable agent harnesses from a minimal seed (Creation) and iteratively revise them from execution feedback (Evolution), measuring held-out task capability and execution-token cost across four domains and five benchmarks.
 
 ### 3. Lifecycle, security, and audit
 
